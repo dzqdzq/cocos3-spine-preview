@@ -1,0 +1,12 @@
+{
+  "name": "spine-editor-preview",
+  "version": "1.0.0",
+  "package_version": 2,
+  "description": "Play Spine animations in the Cocos Creator 3.8 scene editor",
+  "main": "./main.js",
+  "contributions": {
+    "scene": {
+      "script": "./scene.js"
+    }
+  }
+}
